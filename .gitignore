@@ -1,0 +1,23 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.tar.gz
+user-management-system.zip
+
+# Composer (if added later)
+vendor/
