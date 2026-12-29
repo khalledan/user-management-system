@@ -1,6 +1,12 @@
 # User Management System
 
-A secure authentication and role-based access control (RBAC) system built with **pure PHP** (no frameworks) and **MySQL**.
+An authentication and role-based access control (RBAC) system built with **pure PHP** (no frameworks) and **MySQL**.
+
+## Explore the project
+
+Start with [the database schema](sql/schema.sql) to see how accounts and roles fit together. The [admin area](admin/) handles user management. The [API](api/) supports updates from the dashboard.
+
+For a local demo, create two test accounts. Promote one using the installation instructions below, change the other account’s role and check the result after signing in again.
 
 ## Features
 
@@ -37,6 +43,7 @@ A secure authentication and role-based access control (RBAC) system built with *
 1. **Clone the repo**
    ```bash
    git clone https://github.com/khalledan/user-management-system.git
+   cd user-management-system
    ```
 
 2. **Import the database schema**
